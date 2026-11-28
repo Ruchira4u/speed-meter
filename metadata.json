@@ -1,0 +1,6 @@
+{
+  "name": "Speed Meter V1.0",
+  "description": "Tactical police speed tracking radar and bilingual English/Sinhala ANPR intelligence workstation powered by TensorFlow.js and Gemini Vision.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
